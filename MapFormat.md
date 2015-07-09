@@ -15,6 +15,8 @@ Tileset's `tile width` and `tile height` **must be equal** to level's `tile widt
 - `none` (default) - No collision
 - `wall` - Full collision
 - `cloud` - Cloud tiles (one-way platform)
+- `rfield` - Force field right (one-way door)
+- `lfield` - Force field left (one-way door)
 
 #### Animation
 
@@ -38,4 +40,5 @@ Each image layer **must** have a `scaleX` property ranging from 0 to 1, to deter
 
 ### Objects
 
-No objects are currently loaded.
+- `Name` = `Start` - player starting position
+- `collide` - apply collision to tiles, see `collide` Tile property
