@@ -1,12 +1,12 @@
 ### Map
 
-- `Tile Layer Format` `XML` nothing else is supported
+- `Tile Layer Format` = `XML` nothing else is supported
 
 ### Tilesets
 
-You can have **only 1 tileset** per level.
+You can have any number of tilesets per level.
 
-Tileset's `tile width` and `tile height` **must be equal** to level's `tile width` and `tile height`.
+Tilesets' `tile width` and `tile height` *shall* be equal to level's `tile width` and `tile height`, but it is not a strict requirement.
 
 ### Tile properties
 
@@ -26,15 +26,19 @@ Either all three of those, either none should be present.
 - `anim_x` - number of tiles to move along on X axis
 - `anim_y` - number of tiles to move along on Y axis
 
+#### Proper animation
+
+Animation available under Tiled "Tile Animation Editor" is not supported.
+
 ### Tile layers
 
-You are allowed to have **up to 4** tile layers.
+It is allowed to have any number of tile layers, but it is recommended to have **at least 2**.
 
-If present, Layer 4 will be used as a *foreground* layer.
+Last layer will always be used as a *foreground* layer.
 
 ### Image layers
 
-You are allowed to have unlimited number of image layers.
+It is allowed to have unlimited number of image layers.
 
 Each image layer **must** have a `scaleX` property ranging from 0 to 1, to determine it's parallax factor.
 
