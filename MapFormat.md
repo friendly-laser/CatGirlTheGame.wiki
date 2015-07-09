@@ -20,21 +20,23 @@ Tilesets' `tile width` and `tile height` *shall* be equal to level's `tile width
 
 #### Animation
 
-Either all three of those, either none should be present.
+Animated tiles, made with "Tile Animation Editor" GUI are supported.
+
+Alternatively, you can use the *deprecated* property-based format:
 
 - `anim_delay` - number of seconds before next frame
 - `anim_x` - number of tiles to move along on X axis
 - `anim_y` - number of tiles to move along on Y axis
 
-#### Proper animation
-
-Animation available under Tiled "Tile Animation Editor" is not supported.
+NOTE: If used, all three properties must be set.
 
 ### Tile layers
 
 It is allowed to have any number of tile layers, but it is recommended to have **at least 2**.
 
 Last layer will always be used as a *foreground* layer.
+
+Layer visibility is respected -- hidden layers will not be shown in-game.
 
 ### Image layers
 
