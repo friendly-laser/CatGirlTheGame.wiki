@@ -1,6 +1,8 @@
 ### Map
 
-- `Tile Layer Format` = `XML` nothing else is supported
+- `Tile Layer Format` = `XML` (default) supported
+- `Tile Layer Format` = `CSV` supported, recommended
+- `Tile Layer Format` = `Base64` **not supported**
 
 ### Tilesets
 
