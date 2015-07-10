@@ -20,6 +20,12 @@ Tilesets' `tile width` and `tile height` *shall* be equal to level's `tile width
 - `rfield` - Force field right (one-way door)
 - `lfield` - Force field left (one-way door)
 
+#### `hit`
+
+- `none` (default) - No hit response
+- `bounce` - Bounce (spring?)
+- `damage` - Damage (spikes, lava)
+
 #### Animation
 
 Animated tiles, made with "Tile Animation Editor" GUI are supported.
@@ -50,3 +56,4 @@ Each image layer **must** have a `scaleX` property ranging from 0 to 1, to deter
 
 - `Name` = `Start` - player starting position
 - `collide` - apply collision to tiles, see `collide` Tile property
+- `hit` - apply hit response to tiles, see `hit` Tile property **not yet supported**
