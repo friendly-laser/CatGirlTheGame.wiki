@@ -55,5 +55,6 @@ Each image layer **must** have a `scaleX` property ranging from 0 to 1, to deter
 ### Objects
 
 - `Name` = `Start` - player starting position
+- `Type` = `Actor` - spawn actor, `Name` **must** be a valid role name as specified in `roles.xml`
 - `collide` - apply collision to tiles, see `collide` Tile property
 - `hit` - apply hit response to tiles, see `hit` Tile property **not yet supported**
